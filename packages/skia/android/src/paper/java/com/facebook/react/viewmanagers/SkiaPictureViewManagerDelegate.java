@@ -14,8 +14,9 @@ import androidx.annotation.Nullable;
 import com.facebook.react.uimanager.BaseViewManagerDelegate;
 import com.facebook.react.uimanager.BaseViewManager;
 import com.facebook.react.uimanager.LayoutShadowNode;
+import com.shopify.reactnative.skia.SkiaPictureView;
 
-public class SkiaPictureViewManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & SkiaPictureViewManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+public class SkiaPictureViewManagerDelegate<T extends SkiaPictureView, U extends BaseViewManager<T, ? extends LayoutShadowNode> & SkiaPictureViewManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
   public SkiaPictureViewManagerDelegate(U viewManager) {
     super(viewManager);
   }

@@ -14,7 +14,7 @@ import androidx.annotation.Nullable;
 
 import com.shopify.reactnative.skia.SkiaPictureView;
 
-public interface SkiaPictureViewManagerInterface<T extends View> {
+public interface SkiaPictureViewManagerInterface<T extends SkiaPictureView> {
   void setDebug(T view, boolean value);
   void setOpaque(T view, boolean value);
   void setColorSpace(SkiaPictureView view, @Nullable String value);
